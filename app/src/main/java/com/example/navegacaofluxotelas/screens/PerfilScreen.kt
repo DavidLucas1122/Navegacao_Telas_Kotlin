@@ -18,7 +18,7 @@ import androidx.navigation.NavController
 
 
 @Composable
-fun PerfilScreen(navController: NavController, nome: String) {
+fun PerfilScreen(navController: NavController, nome: String, idade: Int) {
     Box(
         modifier = Modifier.fillMaxSize()
             .background(Color(0xFF329F6B))
@@ -26,14 +26,14 @@ fun PerfilScreen(navController: NavController, nome: String) {
 
     ) {
         Text(
-            text = "PERFIL - $nome",
+            text = "PERFIL - $nome - $idade",
             fontWeight = FontWeight.Bold,
             fontSize = 24.sp,
             color = Color.White
         )
 
         Button(
-            onClick = { navController.navigate(route = "menu") },
+            onClick = { navController.popBackStack() },
             colors = ButtonDefaults.buttonColors(
                 containerColor = Color.White
             ),

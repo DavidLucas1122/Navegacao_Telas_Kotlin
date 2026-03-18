@@ -42,7 +42,7 @@ fun MenuScreen(navController: NavController) {
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             Button(
-                onClick = { navController.navigate(route = "perfil/Maria") },
+                onClick = { navController.navigate(route = "perfil/Maria/32") },
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color.White
                 ),
@@ -72,7 +72,7 @@ fun MenuScreen(navController: NavController) {
             }
 
             Button(
-                onClick = { navController.navigate(route = "login") },
+                onClick = { navController.popBackStack() },
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color.White
                 ),

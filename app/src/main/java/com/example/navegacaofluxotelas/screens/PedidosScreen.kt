@@ -32,7 +32,7 @@ fun PedidosScreen(navController: NavController, numeroPedido: String) {
         )
 
         Button(
-            onClick = { navController.navigate(route = "menu") },
+            onClick = { navController.popBackStack() },
             colors = ButtonDefaults.buttonColors(
                 containerColor = Color.White
             ),
